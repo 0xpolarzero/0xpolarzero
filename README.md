@@ -1,4 +1,4 @@
-Software engineer. Mostly AI and blockchain, nearly all of it open source.
+I'm a software engineer, living in Paris.
 
 I'm currently building at **[Amont Labs](https://github.com/amontlabs)**, where I try to recognize early shifts in model capabilities and user behavior, and turn them into useful apps and libraries.
 
